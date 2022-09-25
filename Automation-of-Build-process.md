@@ -3,6 +3,10 @@ Since we do not need the full `.zip` file to update the application, the standal
 
 The exe-file has to be replaced locally. 
 
+**ATTENTION** as of now, one can not download the Artifacts using any HTTP interface, we tried using tokens and wget/curl, not working. 
+
+Instead: We have to upload the artifact (e.g. exe) and place that in the latest version tag release. The bundle action does this. ImSwitch is automatically downloading the latest version by checking the Github API json. 
+
 # Comments:
 
 Once additional dependencies need to be updated, the whole bundle has to be replaced unfortunately
